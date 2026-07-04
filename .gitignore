@@ -1,0 +1,41 @@
+# === Python Cache Files ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === Virtual Environment ===
+venv/
+.venv/
+env/
+.env/
+*.env
+
+# === MySQL Dumps / Logs ===
+*.sql
+*.log
+
+# === System Files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === IDE / Editor Files ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Backup Files ===
+*.bak
+*.tmp
+
+# === Tkinter GUI Assets (if any) ===
+*.ico
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.wav
+*.mp3
